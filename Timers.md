@@ -4,11 +4,11 @@
 
 Runs a timer for a specified duration and loop count.
 
-`tag` - Once the timer is finished, it will do a callback of onTimerCompleted(tag, loops, loopsLeft).
+`tag` - The name of the timer, it will be used in a callback of onTimerCompleted(tag, loops, loopsLeft) when it has finished.
 
-`time` - Optional value, how much time it takes to finish a loop. Default value is 1.
+`time` - Optional value, how much time it takes to finish a loop in seconds. Default value is 1.
 
-`loops` - Optional value, how much loops should it do, if it's set to 0, it will repeat indefinitely. Default value is 1.
+`loops` - Optional value, how many times it should loop. does a callback of onTimerCompleted(tag, loops, loopsLeft) for every time it loops.
 
 # Cancelling Timers
 
