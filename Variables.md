@@ -32,14 +32,20 @@
 
 # Object Variables
 
-`color` - Returns the hex code color of the object. Default is `FFFFFF`.
+`color` - Returns the hex code color of the object as a string. Default is `FFFFFF`.
 
-`scale` - Returns the size of the object. Default is 1. Use `scale.x` and `scale.y`.
+`scale` - Returns the size of the object as a float. Default is 1. Use `scale.x` and `scale.y`.
 
-`angle` - Returns the angle of the object in degrees. Default is 0.
+`angle` - Returns the angle of the object in degrees as a float. Default is 0.
 
 `x` - Returns the x position of the object as a float.
 
 `y` - Returns the y position of the object as a float.
 
 `alpha` - Returns the alpha of the object as a float.
+
+`visible` - Returns the visibility of the sprite as a bool. Default is true.
+
+# Camera Variables
+
+`zoom` - Returns the zoom of the camera as a float. Default is 1.
