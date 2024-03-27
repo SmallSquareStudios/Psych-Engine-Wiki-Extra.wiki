@@ -16,7 +16,7 @@ Gets if the UI key is being held down on the current frame. Returns true if it i
 
 Keys: `'left'`, `'down'`, `'up'`, `'right'`, `'space'`
 
-### keyPressed(name:String)
+### keyReleased(name:String)
 
 Gets if the UI key was released on the current frame. Returns true if it was.
 
