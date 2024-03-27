@@ -34,7 +34,7 @@ Removes a Lua sprite from the game.
 
 ***
 
-## Animation
+# Animation
 
 ### makeAnimatedLuaSprite(tag:String, ?image:String, ?x:Float, ?y:Float, ?spriteType:String)
 Creates a Lua sprite that can easily have animations assigned and played.
