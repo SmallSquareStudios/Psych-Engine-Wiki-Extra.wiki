@@ -16,6 +16,8 @@ Generates a simple rectangular graphic for a sprite.
 * `height` - The height of the graphic to be generated (Default is 256).
 * `color` - The color of the graphic to be generated (Default is "FFFFFF" or "white").
 
+You must already have a sprite made by using makeLuaSprite() for this to work.
+
 ### addLuaSprite(tag:String, front:Bool)
 Adds a Lua sprite to the game.
 
