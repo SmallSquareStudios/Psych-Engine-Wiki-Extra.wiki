@@ -1,4 +1,4 @@
-## Basic Functions
+# Basic Functions
 
 ### makeLuaSprite(tag:String, ?image:String, ?x:Float, ?y:Float)
 Creates a static Lua sprite.
