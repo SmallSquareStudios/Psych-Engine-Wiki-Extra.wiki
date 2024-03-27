@@ -1,85 +1,72 @@
-# Note Tweens
-### noteTweenX(tag:String, note:Int, value:Dynamic, duration:Float, ease:String)
+For a list of tween eases, check [this page](https://api.haxeflixel.com/flixel/tweens/FlxEase.html).
 
-Does a tween on a receptor's X position
+**Please note that calling a tween with a tag of a currently running tween will cancel the running tween.**
+# Note Tweening
+### noteTweenX(tag:String, note:Int, value:Dynamic, duration:Float, ?ease:String)
 
-    tag - Once the tween is finished, it will do a callback of onTweenCompleted(tag)
-    note - Opponent's notes are 0, 1, 2 and 3, respectively. Boyfriend's notes are 4, 5, 6, 7 respectively.
-    value - Target value on the tween end
-    duration - How much time it will take for the tween to end
-    ease - The tweening method used, example: linear, circInOut. Check the link on the note in the first line of this page
+Does a tween on a receptor's X position.
 
-noteTweenY(tag:String, note:Int, value:Dynamic, duration:Float, ease:String)
+`tag` - The name of the tween, it will be used in a callback of onTweenCompleted(tag) when it has finished.
+
+`note` - Opponent's notes are 0, 1, 2 and 3, respectively. The player's notes are 4, 5, 6, 7 respectively.
+
+`value` - Target value on the tween end.
+
+`duration` - How much time it will take for the tween to end.
+
+`ease` - The tweening method used, such as circOut or linear, leave blank for linear.
+
+### noteTweenY(tag:String, note:Int, value:Dynamic, duration:Float, ease:String)
 
 Do a tween on a receptor's Y position
-noteTweenAngle(tag:String, note:Int, value:Dynamic, duration:Float, ease:String)
+### noteTweenAngle(tag:String, note:Int, value:Dynamic, duration:Float, ease:String)
 
 Do a tween on a receptor's Angle value
-noteTweenAlpha(tag:String, note:Int, value:Dynamic, duration:Float, ease:String)
+### noteTweenAlpha(tag:String, note:Int, value:Dynamic, duration:Float, ease:String)
 
 Do a tween on a receptor's Alpha value
 
-Works exactly like noteTweenX
-Starting Timer/Tween Functions
-doTweenX(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
+# Object Tweening
+### doTweenX(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
 
-Do a Tween on an object's X value
+Do a Tween on an object's X value.
 
 Calling this function will cancel another tween that is using the same tag!
 
-    tag - Once the tween is finished, it will do a callback of onTweenCompleted(tag)
-    vars - Variable to tween, example: boyfriend for tweening Boyfriend's X position, boyfriend.scale for tweening Boyfriend's Scale X
-    value - Target value on the tween end
-    duration - How much time it will take for the tween to end
-    ease - The tweening method used, example: linear, circInOut. Check the link on the note i've added up here
+'tag' - The name of the tween, it will be used in a callback of onTweenCompleted(tag) when it has finished.
 
-Example: To do a tween to Boyfriend's Scale X, you should use doTweenX('bfScaleTweenX', 'boyfriend.scale', 1.5, 1, 'elasticInOut'), when the tween ends, it will do a callback for onTweenCompleted('bfScaleTweenX')
-doTweenY(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
+`vars` - The value to tween. This is usually the name of the thing you want to tween.
 
-Do a Tween on an object's Y value
+`value` - Target value on the tween end.
 
-Works exactly like doTweenX
-doTweenAngle(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
+`duration` - How much time it will take for the tween to end.
 
-Do a Tween on an object's Angle value
+`ease` - The tweening method used, such as circOut or linear, leave blank for linear.
 
-Works exactly like doTweenX
-doTweenAlpha(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
+### doTweenY(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
 
-Do a Tween on an object's Alpha value
+Do a Tween on an object's Y value.
 
-Works exactly like doTweenX
-doTweenZoom(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
+### doTweenAngle(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
 
-Do a Tween on a Camera's Zoom
+Do a Tween on an object's Angle value.
 
-Works exactly like doTweenX, but vars should be either: camGame, camHUD or camOther
-doTweenColor(tag:String, vars:String, targetColor:String, duration:Float, ease:String)
+### doTweenAlpha(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
+
+Do a Tween on an object's Alpha value.
+
+### doTweenZoom(tag:String, vars:String, value:Dynamic, duration:Float, ease:String)
+
+Do a Tween on a Camera's Zoom.
+
+`vars` should be either `camGame`, `camHUD`, or `camOther`.
+### doTweenColor(tag:String, vars:String, targetColor:String, duration:Float, ease:String)
 
 Do a Tween on an object's color
 
-Calling this function will cancel another tween that is using the same tag!
+`targetColor` - The color the object will have when the tween ends (must be in hexadecimal).
 
-    tag - Once the tween is finished, it will do a callback of onTweenCompleted(tag)
-    vars - Variable to tween, example: boyfriend for tweening Boyfriend's X position, boyfriend.scale for tweening Boyfriend's Scale X
-    targetColor - The color the object will have when the tween ends (Must be in hexadecimal!)
-    duration - How much time it will take for the tween to end
-    ease - The tweening method used, example: linear, circInOut. Check the link on the note i've added up here
+# Cancelling Tweens
+### cancelTween(tag)
 
-Example: To tween Boyfriend's color to Red, you should use doTweenColor('bfColorTween', 'boyfriend', 'FF0000', 1, 'linear'), when the tween ends, it will do a callback for onTweenCompleted('bfColorTween')
-runTimer(tag:String, time:Float = 1, loops:Int = 1)
-
-Runs a timer with a determined duration and loops count.
-
-Calling this function will cancel another timer that is using the same tag!
-
-    tag - Once the timer is finished, it will do a callback of onTimerCompleted(tag, loops, loopsLeft)
-    time - Optional value, how much time it takes to finish a loop. Default value is 1
-    loops - Optional value, how much loops should it do, if it's set to 0, it will repeat indefinitely. Default value is 1
-
-Cancelling Timer/Tween Functions
-cancelTween(tag)
-
-Cancels a tween using the tag tag, if there even is one.
-cancelTimer(tag)
-Cancels a timer using the tag tag, if there even is one.
+Cancels a tween using the `tag`.
