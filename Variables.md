@@ -30,3 +30,16 @@
 
 `week` - Returns the properly formatted current week file name.
 
+# Object Variables
+
+`color` - Returns the hex code color of the object. Default is `FFFFFF`.
+
+`scale` - Returns the size of the object. Default is 1. Use `scale.x` and `scale.y`.
+
+`angle` - Returns the angle of the object in degrees. Default is 0.
+
+`x` - Returns the x position of the object as a float.
+
+`y` - Returns the y position of the object as a float.
+
+`alpha` - Returns the alpha of the object as a float.
