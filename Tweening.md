@@ -71,3 +71,5 @@ Do a Tween on an object's color
 ### cancelTween(tag)
 
 Cancels a tween using the `tag`.
+
+This does not reset the tween, and the value will be at the position it was before the tween was cancelled.
