@@ -33,7 +33,7 @@ Do a Tween on an object's X value.
 
 Calling this function will cancel another tween that is using the same tag!
 
-'tag' - The name of the tween, it will be used in a callback of onTweenCompleted(tag) when it has finished.
+`tag` - The name of the tween, it will be used in a callback of onTweenCompleted(tag) when it has finished.
 
 `vars` - The value to tween. This is usually the name of the thing you want to tween.
 
