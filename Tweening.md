@@ -1,6 +1,7 @@
 For a list of tween eases, check [this page](https://api.haxeflixel.com/flixel/tweens/FlxEase.html).
 
-**Please note that calling a tween with a tag of a currently running tween will cancel the running tween.**
+**Please note that starting a tween with a tag of a currently running tween will cancel that running tween.**
+
 # Note Tweening
 ### noteTweenX(tag:String, note:Int, value:Dynamic, duration:Float, ?ease:String)
 
