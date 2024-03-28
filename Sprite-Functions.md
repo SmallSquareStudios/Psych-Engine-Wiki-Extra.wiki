@@ -30,7 +30,7 @@ Removes a Lua sprite from the game.
 * `tag` - The sprite's string tag.
 * `destroy` - Whether the sprite should be permanently destroyed (Default is true).
 
-**Notice:** If you permanently destroy a sprite, you will have to recreate it using `makeLuaSprite` before you can add it again!
+**If you permanently destroy a sprite, you will have to recreate it using `makeLuaSprite` before you can add it again.**
 
 ***
 
