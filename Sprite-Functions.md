@@ -34,7 +34,7 @@ Removes a Lua sprite from the game.
 
 ### precacheImage(path:String)
 
-Adds an image to the memory.
+Adds an image to the memory, so if you use `makeLuaSprite` after a song has started, it won't lag.
 
 `path` - The path to the image you want to cache.
 
