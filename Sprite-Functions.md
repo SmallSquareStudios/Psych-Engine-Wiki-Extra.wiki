@@ -32,6 +32,12 @@ Removes a Lua sprite from the game.
 
 **If you permanently destroy a sprite, you will have to recreate it using `makeLuaSprite` before you can add it again.**
 
+### precacheImage(path:String)
+
+Adds an image to the memory.
+
+`path` - The path to the image you want to cache.
+
 ***
 
 # Animation
