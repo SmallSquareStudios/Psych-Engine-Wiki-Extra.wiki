@@ -49,7 +49,7 @@ Creates a Lua sprite that can easily have animations assigned and played.
 * `image` - The image you want the sprite to display when drawn.
 * `x` - The initial X position of the sprite (Default is 0).
 * `y` - The initial Y position of the sprite (Default is 0).
-* `spriteType` - The type of the sprite's animation (Default is "sparrow"). A full list of available sprite types can be found [here](https://github.com/ShadowMario/FNF-PsychEngine/blob/experimental/source/psychlua/LuaUtils.hx#L250).
+* `spriteType` - The type of the sprite's animation (Default is "sparrow").
 
 ### addAnimation(obj:String, name:String, frames:Array(Int), ?framerate:Int, ?loop:Bool)
 Adds an animation a sprite via individual frames.
